@@ -19,6 +19,7 @@ public class Main {
         showAll(contacts);
 
         deleteContact(contacts, "gaga");
+        deleteContact(contacts, "kjhg");
 
 
         showAll(contacts);
