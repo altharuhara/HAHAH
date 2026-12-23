@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="onvogiz:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/onvogiz_jar</output-path>
+    <root id="archive" name="onvogiz.jar">
+      <element id="module-output" name="onvogiz" />
+    </root>
+  </artifact>
+</component>
