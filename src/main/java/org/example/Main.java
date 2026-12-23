@@ -44,13 +44,13 @@ public class Main {
         }
     }
 
-    // Удалить контакт
+
     static void deleteContact(Map<String, String> contacts, String name) {
         contacts.remove(name);
 
     }
 
-    // Показать все контакты
+
     static void showAll(Map<String, String> contacts) {
         for (Map.Entry<String, String> e : contacts.entrySet()) {
             System.out.println(e.getKey() + " " + e.getValue());
