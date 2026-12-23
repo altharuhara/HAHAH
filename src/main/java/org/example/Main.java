@@ -28,6 +28,18 @@ public class Main {
 
 
     static void addContact(Map<String, String> contacts, String name, String phone) {
+
+        if (name == null) {
+            throw new IllegalArgumentException("Имя контакта не должно быть пустым");
+        }
+        if (phone == null) {
+            throw new IllegalArgumentException("Телефон не должен быть пустым");
+        }
+        if (contacts == null) {
+            throw new IllegalArgumentException("Справочник контактов не должен быть пустым");
+        }
+
+
         if (contacts.containsKey(name)) {
             System.out.println("Контакт " + name + " уже есть, телефон обновлен.");
         }
