@@ -12,6 +12,8 @@ public class Main {
         addContact(contacts, "Faf", "87654");
         addContact(contacts, "gaga", "23456789");
 
+        addContact(contacts, "kjhg", "243579");
+
         findPhone(contacts, "gaga");
 
         showAll(contacts);
