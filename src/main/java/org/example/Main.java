@@ -1,5 +1,6 @@
 package org.example;
-import java.util.*;
+import java.util.Map;
+import java.util.HashMap;
 public class Main {
 
     static void main() {
@@ -13,7 +14,7 @@ public class Main {
 
         addContact(contacts, "kjhg", "243579");
 
-        findPhone(contacts, "gaga");
+        IO.println(findPhone(contacts, "gwrgga"));
 
         showAll(contacts);
 
@@ -46,13 +47,8 @@ public class Main {
     }
 
 
-    static void findPhone(Map<String, String> contacts, String name) {
-        String phone = contacts.get(name);
-        if (phone != null) {
-            System.out.println(name + " " + phone);
-        } else {
-            System.out.println("Контакт не найден.");
-        }
+    static String findPhone(Map<String, String> contacts, String name) {
+        return contacts.get(name);
     }
 
 
